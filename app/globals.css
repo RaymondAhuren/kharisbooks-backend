@@ -1,0 +1,122 @@
+
+@import "tailwindcss";
+
+:root {
+  --background: #faf9f6;
+  --foreground: #263d39;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Featured books carousel */
+.featured-books-slider {
+  position: relative;
+}
+
+.featured-books-slider .swiper {
+  padding: 4px 2px 16px;
+}
+
+.featured-books-slider .swiper-button-prev,
+.featured-books-slider .swiper-button-next {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #172B4D;
+  border: 1px solid #DCE2EA;
+  box-shadow: 0 2px 8px rgba(23, 43, 77, 0.12);
+}
+
+.featured-books-slider .swiper-button-prev::after,
+.featured-books-slider .swiper-button-next::after {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.featured-books-slider .swiper-button-prev {
+  left: 4px;
+}
+
+.featured-books-slider .swiper-button-next {
+  right: 4px;
+}
+
+.featured-books-slider .swiper-button-disabled {
+  opacity: 0.3;
+}
+
+@media (max-width: 639px) {
+  .featured-books-slider .swiper-button-prev,
+  .featured-books-slider .swiper-button-next {
+    display: none;
+  }
+}
+
+
+/* Hero book carousel */
+
+.hero-book-slider {
+  padding: 20px 5px 45px !important;
+}
+
+.hero-book-slider .swiper-slide {
+  transition: transform 0.4s ease;
+}
+
+.hero-book-slider .swiper-button-prev,
+.hero-book-slider .swiper-button-next {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #263d39;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.hero-book-slider .swiper-button-prev::after,
+.hero-book-slider .swiper-button-next::after {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.hero-book-slider .swiper-pagination {
+  bottom: 5px !important;
+}
+
+.hero-book-slider .swiper-pagination-bullet {
+  background: #60736a;
+  opacity: 0.4;
+}
+
+.hero-book-slider .swiper-pagination-bullet-active {
+  width: 22px;
+  border-radius: 10px;
+  background: #263d39;
+  opacity: 1;
+}
+
+@media (max-width: 639px) {
+  .hero-book-slider .swiper-button-prev,
+  .hero-book-slider .swiper-button-next {
+    display: none;
+  }
+}
